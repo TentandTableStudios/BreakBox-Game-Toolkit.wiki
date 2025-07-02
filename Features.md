@@ -1,6 +1,6 @@
-###🎮 Main Features of BreakBox (PC Version)
+### 🎮** Main Features of BreakBox (PC Version)**
 
-###📌 Global / Interface
+### 📌 **Global / Interface**
 * Modern themed GUI using ttkbootstrap
 * * Theme switcher (vapor, darkly, litera, superhero)
 * Custom logo display (PNG)
@@ -9,12 +9,12 @@
 * GitHub Update Checker
 * Settings saved in settings.json
 
-🧠 Game Detection Tab
+### 🧠 **Game Detection Tab**
 Detect running .exe game process by name
 PID display and logging
 Notification popups for found/missing processes
 
-### 📂 Save Editor Tab
+### 📂 **Save Editor Tab**
 * Open and edit JSON save files
 * Editable fields: Health, Resources, Level
 * Auto-backup before changes
