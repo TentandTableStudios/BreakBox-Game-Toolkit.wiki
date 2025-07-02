@@ -15,7 +15,7 @@
 1. Install Python 3.9+ from [https://python.org](https://www.python.org/)
 2. Open a terminal or command prompt.
 3. Clone the repository
-4. git clone https://github.com/YourUsername/YourRepo.git
+4. git clone https://github.com/TentandTableStudios/BreakBox-Game-Toolkit.git
 5. cd BreakBox-Game-Toolkit
 6. pip install -r requirements.txt
 7.Run the app: python main.py
