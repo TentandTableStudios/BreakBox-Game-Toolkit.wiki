@@ -17,8 +17,6 @@
 3. Clone the repository
 4. git clone https://github.com/YourUsername/YourRepo.git
 5. cd BreakBox-Game-Toolkit
-
-### Install dependencies:
 6. pip install -r requirements.txt
 7.Run the app: python main.py
 
