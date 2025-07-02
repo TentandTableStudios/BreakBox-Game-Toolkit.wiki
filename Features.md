@@ -1,6 +1,6 @@
-### 🎮** Main Features of BreakBox (PC Version)**
+# 🎮** Main Features of BreakBox (PC Version)**
 
-### 📌 **Global / Interface**
+## 📌 **Global / Interface**
 * Modern themed GUI using ttkbootstrap
 * * Theme switcher (vapor, darkly, litera, superhero)
 * Custom logo display (PNG)
@@ -9,22 +9,22 @@
 * GitHub Update Checker
 * Settings saved in settings.json
 
-### 🧠 **Game Detection Tab**
+## 🧠 **Game Detection Tab**
 Detect running .exe game process by name
 PID display and logging
 Notification popups for found/missing processes
 
-### 📂 **Save Editor Tab**
+## 📂 **Save Editor Tab**
 * Open and edit JSON save files
 * Editable fields: Health, Resources, Level
 * Auto-backup before changes
 * Error catching and validation
 * Save confirmation dialogs
 
-### **🛠 Advanced Tools Tab**
+## **🛠 Advanced Tools Tab**
 **Organized into collapsible sections:**
 
-# 🧬 **Memory Tools**
+### 🧬 **Memory Tools**
 * Snapshot memory state
 * Restore memory state
 * Memory scanner (scan for values like health, ammo)
@@ -32,7 +32,7 @@ Notification popups for found/missing processes
 * Toggle trainer options (e.g., god mode)
 * Watch memory addresses in real time
 
-# 🗂 **File Tools**
+### 🗂 **File Tools**
 * Replace game assets (drag-and-drop)
 * Check file integrity (compare checksums)
 * Decrypt game save files
@@ -40,7 +40,7 @@ Notification popups for found/missing processes
 * Simulate corruption (for glitch testing)
 * Import ZIP mods
 
-# 🎮 **Game Tools**
+### 🎮 **Game Tools**
 * Inject resources into a game folder
 * Launch a game with BreakBox preloaded
 * Auto-backup system for saves
@@ -48,7 +48,7 @@ Notification popups for found/missing processes
 * Tweak game config parameters
 * Run embedded or custom Python scripts
 
-# 🧩 **System Integration**
+### 🧩 **System Integration**
 * Detect Steam install path
 * List installed Steam games
 * Optimize performance (kill background processes)
@@ -56,12 +56,12 @@ Notification popups for found/missing processes
 * Overlay mode toggle (experimental)
 * Discord Rich Presence (optional)
 
-# ⚙️ **Settings Tab**
+### ⚙️ **Settings Tab**
 *Select and apply themes (saves to settings.json)****
 *Default game path entry (UI only; placeholder)****
 *Restart app on theme change****
 
-# 📜 **Logs Tab**
+### 📜 **Logs Tab**
 Console-style log window
 Displays session log (modding_tool.log)
 Logs include feature use, errors, and detections
