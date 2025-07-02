@@ -56,12 +56,12 @@ Notification popups for found/missing processes
 * Overlay mode toggle (experimental)
 * Discord Rich Presence (optional)
 
-### ⚙️ **Settings Tab**
+## ⚙️ **Settings Tab**
 *Select and apply themes (saves to settings.json)****
 *Default game path entry (UI only; placeholder)****
 *Restart app on theme change****
 
-### 📜 **Logs Tab**
+## 📜 **Logs Tab**
 Console-style log window
 Displays session log (modding_tool.log)
 Logs include feature use, errors, and detections
